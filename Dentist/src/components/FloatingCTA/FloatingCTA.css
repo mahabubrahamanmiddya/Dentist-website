@@ -1,0 +1,58 @@
+.floating-cta {
+  position: fixed;
+  bottom: var(--space-6);
+  right: var(--space-6);
+  display: none; /* Hidden by default on desktop */
+  gap: var(--space-3);
+  z-index: 99;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity var(--transition-normal), transform var(--transition-normal);
+}
+
+.floating-cta.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.float-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-lg);
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.float-btn:active {
+  transform: scale(0.95);
+}
+
+.float-call {
+  width: 56px;
+  height: 56px;
+  background-color: var(--surface-card);
+  color: var(--accent-primary);
+  border: 1px solid var(--border-color);
+}
+
+.float-call svg {
+  width: 24px;
+  height: 24px;
+}
+
+.float-book {
+  padding: 0 var(--space-6);
+  height: 56px;
+  background-color: var(--accent-primary);
+  color: white;
+  font-size: var(--text-base);
+}
+
+@media (max-width: 768px) {
+  .floating-cta {
+    display: flex;
+  }
+}

@@ -1,0 +1,37 @@
+/* animations.css - GSAP Preparation */
+
+/* 
+  We use 'invisible' for elements that GSAP will target with 'autoAlpha'
+  to prevent Flash of Unstyled Content (FOUC).
+*/
+.gsap-reveal {
+  visibility: hidden;
+  opacity: 0;
+}
+
+.gsap-reveal-stagger > * {
+  visibility: hidden;
+  opacity: 0;
+}
+
+/* 
+  Interactive Element micro-animations (We keep simple hover states in CSS for perf)
+*/
+.hover-lift {
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}

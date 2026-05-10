@@ -1,0 +1,62 @@
+.why-choose-us {
+  background-color: var(--bg-primary);
+}
+
+.why-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-16);
+  align-items: center;
+}
+
+.reasons-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  margin-top: var(--space-8);
+}
+
+.reason-item {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+}
+
+.reason-icon {
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  background-color: #f0fdfa; /* Fixed light teal for icon bg */
+  color: var(--accent-primary);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+[data-theme='dark'] .reason-icon {
+  background-color: var(--accent-light);
+}
+
+.reason-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.reason-title {
+  font-size: var(--text-base);
+  font-family: var(--font-sans);
+  margin-bottom: var(--space-1);
+}
+
+.reason-desc {
+  font-size: var(--text-sm);
+  margin-bottom: 0;
+}
+
+@media (max-width: 1024px) {
+  .why-container {
+    grid-template-columns: 1fr;
+    gap: var(--space-12);
+  }
+}
